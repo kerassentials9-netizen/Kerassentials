@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dermatologist Shares: The #1 Reason Nail Fungus Keeps Coming Back (And How to Finally Fix It)</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Bebas+Neue&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --dark: #0f1a0f;
+    --dark-soft: #1e2e1e;
+    --green: #2d6a2d;
+    --green-mid: #3d8b3d;
+    --green-light: #5ab55a;
+    --green-pale: #e8f5e8;
+    --green-ultra: #f0faf0;
+    --cream: #fafaf7;
+    --warm-white: #f5f5f0;
+    --border: #d4e8d4;
+    --text: #1a2a1a;
+    --text-soft: #3a4a3a;
+    --text-muted: #6a7a6a;
+    --red: #8b2020;
+    --gold: #b8860b;
+    --col-max: 700px;
+  }
+
+  body {
+    background: var(--cream);
+    color: var(--text);
+    font-family: 'Merriweather', Georgia, serif;
+    font-size: 17px;
+    line-height: 1.8;
+  }
+
+  /* TOP ALERT */
+  .top-alert {
+    background: var(--green);
+    color: #fff;
+    text-align: center;
+    padding: 11px 20px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.03em;
+  }
+  .top-alert strong { color: #a8ffa8; }
+
+  /* HEADER */
+  header {
+    background: #fff;
+    border-bottom: 3px solid var(--green);
+    padding: 16px 20px;
+    text-align: center;
+  }
+  .pub-label {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 3px;
+  }
+  .pub-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 30px;
+    letter-spacing: 0.08em;
+    color: var(--dark);
+  }
+  .pub-name span { color: var(--green-mid); }
+  .pub-meta {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 4px;
+  }
+
+  .container {
+    max-width: var(--col-max);
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* HERO */
+  .hero { padding: 44px 0 32px; }
+
+  .tag {
+    display: inline-block;
+    background: var(--green);
+    color: #fff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 5px 14px;
+    margin-bottom: 18px;
+  }
+
+  h1 {
+    font-family: 'Merriweather', serif;
+    font-size: clamp(26px, 4.5vw, 42px);
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--dark);
+    margin-bottom: 18px;
+  }
+  h1 em { font-style: italic; color: var(--green-mid); }
+
+  .deck {
+    font-size: 18px;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--text-soft);
+    border-left: 4px solid var(--green-light);
+    padding-left: 18px;
+    margin-bottom: 22px;
+    line-height: 1.65;
+  }
+
+  .byline {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    color: var(--text-muted);
+    padding: 14px 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 32px;
+  }
+  .byline strong { color: var(--text-soft); }
+
+  /* BODY */
+  .body p { margin-bottom: 20px; color: var(--text-soft); }
+  .body p strong { color: var(--dark); font-weight: 700; }
+
+  /* PULL QUOTE */
+  .pull {
+    margin: 32px 0;
+    padding: 22px 26px;
+    background: var(--green-pale);
+    border-top: 2px solid var(--green-mid);
+    border-bottom: 2px solid var(--green-mid);
+    text-align: center;
+  }
+  .pull p {
+    font-size: clamp(18px, 2.8vw, 22px);
+    font-style: italic;
+    color: var(--dark);
+    line-height: 1.45;
+    margin: 0;
+  }
+  .pull p strong { color: var(--green); }
+
+  /* EXPERT BOX */
+  .expert {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--green-mid);
+    padding: 20px;
+    margin: 28px 0;
+    border-radius: 2px;
+  }
+  .expert-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--green-pale);
+    border: 2px solid var(--green-mid);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 20px;
+    color: var(--green);
+    flex-shrink: 0;
+  }
+  .expert-text h4 {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    color: var(--dark);
+    margin-bottom: 3px;
+  }
+  .expert-text p {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  /* INGREDIENTS */
+  .ingredients {
+    background: var(--green-ultra);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--green);
+    padding: 22px 24px;
+    margin: 28px 0;
+    border-radius: 2px;
+  }
+  .ingredients h3 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--dark);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 16px;
+  }
+  .ing-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  @media (max-width: 500px) { .ing-grid { grid-template-columns: 1fr; } }
+  .ing-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    color: var(--text-soft);
+  }
+  .ing-icon {
+    font-size: 18px;
+    margin-top: 1px;
+    flex-shrink: 0;
+  }
+  .ing-item strong {
+    display: block;
+    color: var(--dark);
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 1px;
+  }
+
+  /* DIVIDER */
+  .divider {
+    text-align: center;
+    margin: 30px 0;
+    position: relative;
+  }
+  .divider::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0; right: 0;
+    height: 1px;
+    background: var(--border);
+  }
+  .divider span {
+    background: var(--cream);
+    padding: 0 14px;
+    position: relative;
+    color: var(--green-mid);
+    font-size: 18px;
+  }
+
+  /* TESTIMONIALS */
+  .testi-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 28px 0;
+  }
+  @media (max-width: 520px) { .testi-grid { grid-template-columns: 1fr; } }
+  .testi {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    padding: 18px;
+  }
+  .stars { color: var(--gold); font-size: 14px; margin-bottom: 8px; }
+  .testi p {
+    font-family: 'DM Sans', sans-serif;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--text-soft);
+    margin-bottom: 10px;
+    line-height: 1.6;
+  }
+  .testi cite {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 600;
+    color: var(--text-muted);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  /* URGENCY */
+  .urgency {
+    background: var(--red);
+    color: #fff;
+    text-align: center;
+    padding: 12px 20px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    margin: 28px 0;
+    border-radius: 2px;
+  }
+
+  /* CTA */
+  .cta-box {
+    background: var(--dark);
+    padding: 40px 28px;
+    text-align: center;
+    margin: 36px 0;
+    position: relative;
+    overflow: hidden;
+    border-radius: 2px;
+  }
+  .cta-box::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at center, rgba(90,181,90,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .cta-box h2 {
+    font-family: 'Merriweather', serif;
+    font-size: clamp(20px, 3.5vw, 30px);
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 12px;
+    line-height: 1.3;
+    position: relative;
+  }
+  .cta-box h2 em { color: var(--green-light); font-style: italic; }
+  .cta-box > p {
+    font-family: 'DM Sans', sans-serif;
+    color: rgba(255,255,255,0.75);
+    font-size: 15px;
+    margin-bottom: 26px;
+    max-width: 440px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+  }
+  .cta-btn {
+    display: inline-block;
+    background: var(--green-mid);
+    color: #fff;
+    text-decoration: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 17px 42px;
+    border-radius: 2px;
+    letter-spacing: 0.02em;
+    transition: background 0.2s, transform 0.2s;
+    position: relative;
+    z-index: 1;
+  }
+  .cta-btn:hover { background: var(--green-light); transform: translateY(-2px); }
+  .cta-sub {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    color: rgba(255,255,255,0.45);
+    margin-top: 14px;
+    position: relative;
+  }
+
+  /* BADGES */
+  .badges {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0 28px;
+  }
+  .badge {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--green);
+    background: var(--green-pale);
+    border: 1px solid var(--border);
+    padding: 5px 14px;
+    border-radius: 20px;
+    letter-spacing: 0.03em;
+  }
+
+  /* FOOTER */
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 22px 20px;
+    text-align: center;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 40px;
+    line-height: 1.7;
+    background: #fff;
+  }
+  footer a { color: var(--text-muted); }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .hero { animation: fadeUp 0.6s ease both; }
+  .body { animation: fadeUp 0.7s 0.1s ease both; }
+</style>
+</head>
+<body>
+
+<div class="top-alert">
+  <strong>SPECIAL REPORT:</strong> Why most nail fungus treatments fail — and the natural oil blend dermatologists are now recommending instead
+</div>
+
+<header>
+  <div class="pub-label">Health & Wellness</div>
+  <div class="pub-name">Skin & Nail <span>Health</span> Review</div>
+  <div class="pub-meta">Independent Health Reporting · 2025</div>
+</header>
+
+<main>
+  <div class="container">
+
+    <section class="hero">
+      <span class="tag">Nail Health Discovery</span>
+      <h1>The Real Reason Nail Fungus <em>Keeps Coming Back</em> — And the Natural Oil Blend That Finally Addresses the Root Cause</h1>
+      <p class="deck">Scientists from the U.S. CDC revealed a hidden problem with standard fungal treatments that most people never hear about. Here's what they found — and what's working instead.</p>
+      <div class="byline">
+        By <strong>Skin & Nail Health Review Staff</strong> &nbsp;|&nbsp; Based on published CDC and dermatology research &nbsp;|&nbsp; 4-minute read
+      </div>
+    </section>
+
+    <article class="body">
+
+      <p>If you've ever tried a cream, gel, or oral pill for toenail fungus — and watched it come right back a few months later — you're not alone. And according to new research, <strong>it's not because you did anything wrong.</strong></p>
+
+      <p>The problem runs deeper than most people realize. And once you understand it, the pattern of recurring infections finally makes sense.</p>
+
+      <p>Researchers at the <strong>U.S. Centers for Disease Control and Prevention (CDC)</strong> identified a critical flaw in how most antifungal treatments are used: the vast majority of people stop treatment too early — before the infection has been fully addressed and before a completely healthy nail has grown back.</p>
+
+      <div class="pull">
+        <p>"Stopping antifungal treatment halfway through doesn't just fail to clear the infection — <strong>it can make the fungus significantly harder to treat next time.</strong>"</p>
+      </div>
+
+      <p>When treatment is interrupted, the fungus doesn't simply go away. It adapts. Over time, this creates what scientists call <strong>antifungal resistance</strong> — a state where the same treatments that once worked begin to have little to no effect. It's why so many people cycle through product after product with disappointing results.</p>
+
+      <div class="expert">
+        <div class="expert-avatar">🔬</div>
+        <div class="expert-text">
+          <h4>What dermatologists are now recommending</h4>
+          <p>Rather than aggressive antifungal compounds that risk resistance, board-certified dermatologists are increasingly turning to <strong>plant-based oil formulas</strong> — ingredients like tea tree oil, lavender oil, and undecylenic acid — which support nail and skin health through a gentler, more sustained approach.</p>
+        </div>
+      </div>
+
+      <p>That's exactly the principle behind <strong>Kerassentials</strong> — a concentrated blend of 8 natural oils and minerals formulated specifically to support healthy nails and skin, without the harsh compounds that contribute to resistance over time.</p>
+
+      <p>The formula is applied topically with a precision applicator, making it easy to use daily. And unlike oral antifungal medications, it doesn't require a prescription or carry risks of liver-related side effects.</p>
+
+      <div class="ingredients">
+        <h3>What's inside every drop of Kerassentials</h3>
+        <div class="ing-grid">
+          <div class="ing-item">
+            <span class="ing-icon">🌿</span>
+            <div><strong>Tea Tree Oil</strong>Well-studied antifungal properties, supports a clean nail environment</div>
+          </div>
+          <div class="ing-item">
+            <span class="ing-icon">💜</span>
+            <div><strong>Lavender Oil</strong>Protects nail keratin, soothes surrounding skin</div>
+          </div>
+          <div class="ing-item">
+            <span class="ing-icon">🌱</span>
+            <div><strong>Lemongrass Oil</strong>Supports prevention of recurring fungal growth</div>
+          </div>
+          <div class="ing-item">
+            <span class="ing-icon">🍃</span>
+            <div><strong>Aloe Vera</strong>Moisturizes, soothes irritated skin around the nail</div>
+          </div>
+          <div class="ing-item">
+            <span class="ing-icon">🌾</span>
+            <div><strong>Organic Flaxseed Oil</strong>Boosts skin's natural immunity, helps with inflammation</div>
+          </div>
+          <div class="ing-item">
+            <span class="ing-icon">🥜</span>
+            <div><strong>Almond Oil</strong>Nourishes nails, supports healthy regrowth</div>
+          </div>
+          <div class="ing-item">
+            <span class="ing-icon">☀️</span>
+            <div><strong>Tocopheryl Acetate (Vit. E)</strong>Protects skin and prevents premature aging</div>
+          </div>
+          <div class="ing-item">
+            <span class="ing-icon">🔬</span>
+            <div><strong>Undecylenic Acid</strong>Beneficial fatty acid that helps support nail protection</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="badges">
+        <span class="badge">✓ Non-GMO</span>
+        <span class="badge">✓ Plant-Based Ingredients</span>
+        <span class="badge">✓ No Harsh Chemicals</span>
+        <span class="badge">✓ Easy Daily Use</span>
+        <span class="badge">✓ 60-Day Guarantee</span>
+      </div>
+
+      <div class="divider"><span>✦</span></div>
+
+      <p>Thousands of men and women across the United States have incorporated Kerassentials into their daily routine. Here's what some of them are saying:</p>
+
+      <div class="testi-grid">
+        <div class="testi">
+          <div class="stars">★★★★★</div>
+          <p>"This literally saved my feet. I can't recommend Kerassentials enough — my nails look better than they have in years."</p>
+          <cite>— Ella S., New York, NY</cite>
+        </div>
+        <div class="testi">
+          <div class="stars">★★★★★</div>
+          <p>"I've been struggling with foot fungus since high school. This is the only thing that actually made a noticeable difference. I still can't believe how well it worked."</p>
+          <cite>— Riley H., Wyoming</cite>
+        </div>
+        <div class="testi">
+          <div class="stars">★★★★★</div>
+          <p>"I tried so many products before this. Kerassentials is the only one I've stuck with because I can actually see the results. My nails look healthy again."</p>
+          <cite>— Brandon J., Chicago, IL</cite>
+        </div>
+        <div class="testi">
+          <div class="stars">★★★★★</div>
+          <p>"Simple to use, no weird smell, and it genuinely works. After a few weeks I noticed a real change in how my nails looked and felt."</p>
+          <cite>— Martha G., Austin, TX</cite>
+        </div>
+      </div>
+
+      <div class="urgency">
+        ⚠️ <strong>Note:</strong> Nail health takes time — consistency matters. The sooner you start a daily routine, the sooner you can begin seeing results.
+      </div>
+
+      <p>Kerassentials comes with a <strong>60-day money-back guarantee</strong> — so there's no risk in trying it. If you don't see improvement in your nail and skin appearance, you can request a full refund, no questions asked.</p>
+
+      <p>Whether you've been dealing with discolored, brittle, or uncomfortable nails for months or years — <strong>this simple daily habit may be exactly what your routine has been missing.</strong></p>
+
+    </article>
+
+    <section class="cta-box">
+      <h2>See the Full Kerassentials Formula<br><em>— And Claim Your Discount Today</em></h2>
+      <p>Visit the official page to see current pricing, bundle options, and the 60-day guarantee. Limited stock available.</p>
+      <a href="https://www.checkout-ds24.com/redir/533765/Eliaspersonal/" class="cta-btn" target="_blank" rel="noopener">
+        Support My Nail Health Now →
+      </a>
+      <p class="cta-sub">Official page · 60-day money-back guarantee · Secure checkout</p>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>This is a sponsored article. Individual results may vary. The information presented is for general wellness purposes only and does not constitute medical advice. Consult a qualified healthcare professional before starting any new health regimen. This page contains affiliate links — if you make a purchase, we may earn a commission at no additional cost to you.</p>
+    <p style="margin-top:8px;">© 2025 Skin & Nail Health Review · <a href="#">Privacy Policy</a> · <a href="#">Terms of Use</a> · <a href="#">Affiliate Disclosure</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
